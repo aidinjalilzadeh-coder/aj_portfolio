@@ -10,7 +10,7 @@
     "build:tina": "npm run build:posts && tinacms build"
   },
   "dependencies": {
-    "@tinacms/cli": "latest",
+    "@tinacms/cli": "^3.0.0",
     "react-dnd": "^16.0.1",
     "react-dnd-html5-backend": "^16.0.1",
     "tinacms": "^3.12.0"
