@@ -144,7 +144,7 @@ Hopefully by comparing these two schemes- linear vs quadratic - you get a sense 
 
 1. What if in the evaluation of $\int\_a^b f(t) dt$ we approximate $f(t)$ with $f(b)$ over the interval $\lbrack a,b \rbrack$? Does it have any effect on the order of convergence?
 2. What if we replace $f(t)$ with $f(c)$ where $c=\frac{a+b}{2}$, is the midpoint of the interval? Derive the composite formula and expressions for the LTE and GE. Also, will $f \in \mathcal{C}^1 \lbrack a,b \rbrack$ suffice or need further conditions?
-3. What if we replace $f(t)$ with $\frac{1}{2}\big(f(a)+f(b)\big)$, i.e. the average value of $f(a)$ and $f(b)$? does this action change the area of the rectangular sub-intervals? Derive the composite formula and expressions for the LTE and GE. Will $f \in \mathcal{C}^1 \lbrack a,b \rbrack$ suffice or need further conditions?
+3. What if we replace $f(t)$ with $\frac{1}{2}\big(f(a)+f(b)\big)$, i.e. the average value of $f(a)$ and $f(b)$? does this action change the area of the rectangular sub-intervals? Derive the composite formula and expressions for the LTE and GE. Will $f \in \mathcal{C}^1 \lbrack a,b \rbrack$ suffice or need further conditions?    
 
 *Questions for you to investigate further...*
 
