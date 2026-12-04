@@ -125,7 +125,7 @@ So this scheme is of order 1 since the error declines linearly in $h$ ($e\_n \pr
 Let us try a very basic integral whose exact value is known: $\int\_0^2 3x^2 dx = 8$. Take a good look at the table below and find a relation between the computational cost ($n$) and the accuracy. This kind of comparison, in general, should give you a good idea about the efficiency of a numerical method.
 
 <figure> 
- <img src="/images/Table1_euler.png"
+ <img src="/images/Table1_Euler.png"
   alt="Tab1"
   style="width: 65%; height: 250px;">
 </figure>
@@ -133,7 +133,7 @@ Let us try a very basic integral whose exact value is known: $\int\_0^2 3x^2 dx 
 The example of estimating $\pi$ should demonstrate the differences in the speed of convergence when a plain order $h$ rate of convergence becomes order $h^2$. Take a look at Eqn. $(0)$ just to recall the underlying integral. The comparisong is shown in the following table.
 
 <figure> 
- <img src="/images/Table2_compare.png"
+ <img src="/images/Table2_Compare.png"
   alt="Tab2"
   style="width: 95%; height: 250px;">
 </figure>
@@ -144,7 +144,7 @@ Hopefully by comparing these two schemes- linear vs quadratic - you get a sense 
 
 1. What if in the evaluation of $\int\_a^b f(t) dt$ we approximate $f(t)$ with $f(b)$ over the interval $\lbrack a,b \rbrack$? Does it have any effect on the order of convergence?
 2. What if we replace $f(t)$ with $f(c)$ where $c=\frac{a+b}{2}$, is the midpoint of the interval? Derive the composite formula and expressions for the LTE and GE. Also, will $f \in \mathcal{C}^1 \lbrack a,b \rbrack$ suffice or need further conditions?
-3. What if we replace $f(t)$ with $\frac{1}{2}\big(f(a)+f(b)\big)$, i.e. the average value of $f(a)$ and $f(b)$? does this action change the area of the rectangular sub-intervals? Derive the composite formula and expressions for the LTE and GE. Will $f \in \mathcal{C}^1 \lbrack a,b \rbrack$ suffice or need further conditions?    
+3. What if we replace $f(t)$ with $\frac{1}{2}\big(f(a)+f(b)\big)$, i.e. the average value of $f(a)$ and $f(b)$? does this action change the area of the rectangular sub-intervals? Derive the composite formula and expressions for the LTE and GE. Will $f \in \mathcal{C}^1 \lbrack a,b \rbrack$ suffice or need further conditions?
 
 *Questions for you to investigate further...*
 
